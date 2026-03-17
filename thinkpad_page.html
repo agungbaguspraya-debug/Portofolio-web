@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Think pad</title>
+    <link rel="icon" type="image/x-icon" href="img/apps.49976.13760829730430362.1d7a68fe-b22e-459c-8789-8b3a160d1b87.png"> </link>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <nav class="w-full bg-neutral-50 border-b">
+      <div class="h-14 flex items-center px-4 border-b">
+        <img src="img/lenovo-2.svg" alt="Logo" class="h-7" />
+      </div>
+
+      <div class="border-b">
+        <div class="h-14 px-4 grid grid-cols-5 items-center">
+          <div class="col-span-3">
+            <ul class="flex gap-10 text-sm font-medium">
+              <li>Products</li>
+              <li>Solutions</li>
+              <li>Services</li>
+              <li>Support</li>
+              <li>
+                <a href="index.html">About</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-span-2 flex justify-end">
+            <div
+              class="flex items-center border rounded-md px-4 py-2 w-full max-w-lg"
+            >
+              <input
+                type="text"
+                placeholder="What are you looking for today?"
+                class="w-full text-sm outline-none"
+              />
+              <svg
+                class="w-5 h-5 text-gray-600 shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-4.35-4.35M10 18a8 8 0 100-16 8 8 0 000 16z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-bl">
+         <ul class="flex gap-8 px-4 h-12 items-center text-sm" >         
+          <li class="text-blue-600 font-semibold">Laptops
+          <li>Desktops</li>
+          <li>Workstations</li>
+          <li>Tablets</li>
+          <li>Phones</li>
+          <li>Monitors</li>
+          <li>Servers & Storage</li>
+          <li>Support</li>
+        </li>
+      </ul>
+      </div>
+    </nav>
+
+    <section class="relative w-full h-[80vh] overflow-hidden">
+      <div
+        id="carouselWrapper"
+        class="flex h-full transition-transform duration-500 ease-in-out"
+      ></div>
+      <h1
+        class="absolute right-[50%] top-[40%] translate-x-1/2 font-bold text-white text-6xl font-(Montserrat Alternates Bold)"
+      >
+        ThinkPad
+      </h1>
+
+      <button
+        onclick="prevSlide()"
+        class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 text-white px-3 py-1 rounded-full w-[50px] h-[50px]"
+      >
+        ❮
+      </button>
+
+      <button
+        onclick="nextSlide()"
+        class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 text-white px-3 py-1 rounded-full w-[50px] h-[50px]"
+      >
+        ❯
+      </button>
+    </section>
+
+    <!-- pidio  -->
+
+    <section class="">
+      <!-- pidio 1 -->
+      <div class="w-full flex justify-end py-20">
+        <div class="relative w-full max-w-[1500px] px-6 md:px-12">
+          <div class="rounded-2xl overflow-hidden shadow-xl w-full">
+            <div class="w-full h-0 pb-[44%] relative">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                class="absolute inset-0 w-full h-full object-cover"
+              >
+                <source
+                  src="img/lenovo-laptop-thinkpad-series-feature-1-360-hinge-video-v2.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+
+          <div
+            class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-[20%] bg-black/90 backdrop-blur-md text-white p-10 md:p-12 rounded-2xl shadow-2xl w-[360px] md:w-[400px]"
+          >
+            <h2 class="text-[32px] font-semibold leading-tight">
+              Relentless innovation
+            </h2>
+
+            <p class="mt-4 text-[15px] leading-relaxed opacity-90">
+              The way we compute. The way we do business. The way we live our
+              lives. Every time business has gone somewhere new, discovered
+              something different, or done something revolutionary, chances are,
+              ThinkPad was there. We stem from a long tradition of firsts.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- pidio 2 -->
+      <div class="w-full flex justify-start py-20">
+        <div class="relative w-full max-w-[1500px] px-6 md:px-12">
+          <div class="rounded-2xl overflow-hidden shadow-xl w-full">
+            <div class="w-full h-0 pb-[44%] relative">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                class="absolute inset-0 w-full h-full object-cover"
+              >
+                <source
+                  src="img/lenovo-laptop-thinkpad-series-feature-2-battery-life-video-v2(1).mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+
+          <div
+            class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-[20%] bg-black/90 backdrop-blur-md text-white p-10 md:p-12 rounded-2xl shadow-2xl w-[360px] md:w-[400px]"
+          >
+            <h2 class="text-[32px] font-semibold leading-tight">
+              Trusted Quality
+            </h2>
+
+            <p class="mt-4 text-[15px] leading-relaxed opacity-90">
+              ThinkPad systems are engineered for durability. We know your
+              business depends on your PC to keep you going. So every ThinkPad
+              is made to endure.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!--   pidio 3 -->
+      <div class="w-full flex justify-end py-20">
+        <div class="relative w-full max-w-[1500px] px-6 md:px-12">
+          <div class="rounded-2xl overflow-hidden shadow-xl w-full">
+            <div class="w-full h-0 pb-[44%] relative">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                class="absolute inset-0 w-full h-full object-cover"
+              >
+                <source
+                  src="img/lenovo-laptop-thinkpad-series-feature-3-clear-audio-video-v2.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+
+          <div
+            class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-[20%] bg-black/90 backdrop-blur-md text-white p-10 md:p-12 rounded-2xl shadow-2xl w-[360px] md:w-[400px]"
+          >
+            <h2 class="text-[32px] font-semibold leading-tight">
+              Purposeful Design
+            </h2>
+
+            <p class="mt-4 text-[15px] leading-relaxed opacity-90">
+              To best serve our customers, we focus on process improvement,
+              ergonomics, and usability—so you can focus on achieving results
+              for your business.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pt-[10%] pb-[5%] px-[2.5%]">
+      <div
+        id="carousel"
+        class="flex overflow-x-auto space-x-4 snap-x snap-mandatory h-[60%]"
+      >
+        <div></div>
+        <div
+          class="min-w-[250px] w-[50%] snap-center bg-white shadow-md rounded-xl space-y-4 p-4 flex-shrink-0"
+        >
+          <div class="w-full h-[50vh] rounded-md overflow-hidden relative">
+            <img
+              class="w-full h-full object-cover"
+              src="img/GTAP-ThinkPad-X9-Series-500x206.avif"
+              alt=""
+            />
+          </div>
+
+          <h2 class="font-bold text-xl mb-2">X9 Series</h2>
+          <p class="text-gray-600">
+            Cooler. Lighter. Smarter. Effortless Connectivity & Support That
+            Never Sleeps
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-gray-300 py-12 px-[5%]">
+      <div class="px-[5%] grid grid-cols-5">
+        <div>
+          <h2 class="font-semibold mb-3">ABOUT LENOVO</h2>
+          <ul class="text-sm">
+            <li>About Lenovo</li>
+            <li>News</li>
+            <li>Investor Relations</li>
+            <li>ESG</li>
+            <li>Legal information</li>
+            <li>Jobs at Lenovo</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-semibold mb-3">PRODUCTS</h2>
+          <ul class="text-sm">
+            <li>Laptop & Ultrabook</li>
+            <li>AI PC</li>
+            <li>Tablet</li>
+            <li>Smartphone</li>
+            <li>Desktop & All-in-One</li>
+            <li>Workstations</li>
+            <li>Servers & Storage</li>
+            <li>Product Recalls</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-semibold mb-3">CUSTOMER HELP</h2>
+          <ul class="text-sm">
+            <li>Contact Lenovo</li>
+            <li>Support</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-semibold mb-3">RESOURCES</h2>
+          <ul class="text-sm">
+            <li>Where to Buy</li>
+            <li>Product Compliance</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-semibold mb-3">PORTFOLIO</h2>
+          <ul class="text-sm">
+            <li>ThinkPad</li>
+            <li>IdeaPad</li>
+            <li>Yoga</li>
+            <li>Legion</li>
+            <li>ThinkCentre</li>
+            <li>IdeaCentre</li>
+            <li>Workstations</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-[50px] text-center">
+        <h5 class="text-sm text-gray-400">
+          © 2025 Lenovo. All rights reserved.
+        </h5>
+      </div>
+    </footer>
+  </body>
+  <script src="carosel.js"></script>
+</html>
